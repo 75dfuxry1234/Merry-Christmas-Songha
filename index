@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>🎄 송하에게 보내는 겨울 편지</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>">
+
+  <!-- 카카오톡, 디스코드 등 링크 공유 썸네일 미리보기 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://75dfuxry1234.github.io/songha-xmas/" />
+  <meta property="og:title" content="🎄 송하에게 보내는 겨울 편지" />
+  <meta property="og:description" content="송하에게 따뜻한 마음과 겨울 편지를 남겨주세요 💌" />
+  <meta property="og:image" content="https://75dfuxry1234.github.io/songha-xmas/thumbnail.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🎄 송하에게 보내는 겨울 편지" />
+  <meta name="twitter:description" content="송하에게 따뜻한 마음과 겨울 편지를 남겨주세요 💌" />
+  <meta name="twitter:image" content="https://75dfuxry1234.github.io/songha-xmas/thumbnail.jpg" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background-color: #111122; }
+    .app-frame {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      border: 0;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    class="app-frame"
+    src="https://script.google.com/macros/s/AKfycbxCMYnNXEKxVxFiMQH10c6uNwUuhPfad_hMzPXUfAE7ReszperX_jzt0LRF0iJEOxzT/exec"
+    title="송하에게 보내는 겨울 편지"
+    allow="clipboard-write"
+  ></iframe>
+</body>
+</html>
